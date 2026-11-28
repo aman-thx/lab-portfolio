@@ -15,8 +15,8 @@
 <h1>Amanuel Alemu</h1>
 <img src="images/IMG_1204.JPG" alt="profile photo" title="Amanuel Alemu" width="200">
 <p><a href="projects.html">See all my projects →</a></p>
-<p>Software Engineering student and aspiring web developer.</p>
-<button type="button" onclick="document.getElementById('hire-dialog').showModal()">Hire me</button>
+<p class="tagline">Software Engineering student and aspiring web developer.</p>
+<button class="btn" type="button" onclick="document.getElementById('hire-dialog').showModal()">Hire me</button>
 <dialog id="hire-dialog">
 <h2>Available for internships</h2>
 <p>I am available for internships and freelance web projects from June 2027.</p>
@@ -219,7 +219,8 @@ Oriented Programming</td> <td>4</td>
 </table>
 
 <hr>
-<h2 id="contact">Contact</h2>
+<section id="contact">
+<h2>Contact</h2>
 <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
 <p>Email: <a href="mailto:amanuel.alemu@aastustudent.edu.etc">amanuel.alemu@aastustudent.edu.et</a></p>
 <p>Phone: <a href="tel:+251911223344">+251&nbsp;911&nbsp;223&nbsp;344</a></p>
@@ -311,9 +312,10 @@ pattern="0[79][0-9]{8}" title="10 digits starting with 09 or 07"> <br><br>
 <input type="checkbox" id="copy" name="copy" value="yes">
 <label for="copy">Send me a copy of this message</label>
 </fieldset>
-<button type="submit">Send Message</button>
-<button type="reset">Clear</button>
+<button class="btn" type="submit">Send Message</button>
+<button class="btn btn-secondary" type="reset">Clear</button>
 </form>
+</section>
 </section>
 </main>
 <footer>
